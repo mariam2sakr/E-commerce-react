@@ -1,0 +1,18 @@
+.Contact {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; 
+  text-align: center;
+  padding-top: 100px;
+}
+.Contact .container {
+  flex: 1; 
+}
+.h-contact{
+     font-weight: bolder;
+     font-size: 35px;
+}
+.Contact form {
+  max-width: 500px;
+  margin: auto;
+}

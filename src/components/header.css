@@ -1,0 +1,27 @@
+.navbar{
+     box-shadow: 0px 0px 40px 3px rgba(0, 0, 0, 0.622);
+}
+
+@media(min-width:480px) and (max-width:885px){
+     .btn-outline-dark{
+          font-size: 13px !important ;
+     }
+}
+@media (max-width: 576px) { /* للعرض الصغير / الموبايل */
+  .navbar-collapse {
+    text-align: center; /* مركزة النصوص داخلها */
+  }
+
+  .navbar-nav {
+    flex-direction: column; /* تخلي اللينكات تبقى فوق بعض بدل صف واحد */
+    align-items: center; /* مركزة العناصر عموديًا */
+  }
+
+  .navbar-nav .nav-item {
+    margin-bottom: 10px; /* مسافة بين اللينكات */
+  }
+
+  .d-flex {
+    justify-content: center !important; /* لو فيه form أزرار السلة واللينكات */
+  }
+}

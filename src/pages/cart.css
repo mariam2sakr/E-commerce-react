@@ -1,0 +1,22 @@
+.Cart{
+     padding-top: 100px;
+}
+.btn-inc , .btn-dec {
+     border-radius: 10px;
+     border: 1px solid black;
+}
+
+@media(max-width:480px){
+     .btns-inc-dec{
+          margin-right:80px;
+     }
+     .item-quantity{
+          margin: 0px 15px !important;
+     }
+     .cart-img{
+          width: 100px;
+     }
+     .cart-item-name{
+          font-size: 13px;
+     }
+}

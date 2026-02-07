@@ -1,0 +1,14 @@
+.About {
+  min-height: 100vh;
+  padding: 100px 30px 20px 30px;
+  text-align: center;
+  line-height: 40px;
+}
+.h-about{
+     font-weight: bolder;
+     font-size: 40px;
+}
+.h-more-product{
+     font-weight: bolder;
+     font-size: 25px;
+}
